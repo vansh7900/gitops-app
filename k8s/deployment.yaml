@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: myapp
-        image: dockerhub_username/myapp:latest
+        image: vansh7900/gitops-app:latest
         ports:
         - containerPort: 3000
